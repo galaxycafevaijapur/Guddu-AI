@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Guddu AI — Your AI Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">🤖</div>
+        <div>
+          <h1>Guddu AI</h1>
+          <p><span class="dot"></span> Online AI Assistant</p>
+        </div>
+      </div>
+      <button class="icon-btn" id="clearBtn" title="New chat">＋</button>
+    </header>
+
+    <section class="chat" id="chat">
+      <div class="welcome">
+        <div class="big-logo">🤖</div>
+        <h2>Namaste! 🙏</h2>
+        <p>Main <b>Guddu AI</b> hoon. Aap mujhse kuch bhi pooch sakte ho.</p>
+        <div class="chips">
+          <button>Latest information search karo</button>
+          <button>Ek rap likho</button>
+          <button>Code mein help karo</button>
+          <button>Research report banao</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="status" id="status">
+      <span></span> Grounding ready • API connection will be added in Step 2
+    </div>
+
+    <form class="composer" id="composer">
+      <button type="button" class="attach" title="Attach file">📎</button>
+      <input id="prompt" autocomplete="off" placeholder="Guddu AI se kuch poochho..." />
+      <button type="button" class="mic" title="Voice input">🎙️</button>
+      <button class="send" type="submit" title="Send">➤</button>
+    </form>
+
+    <footer>Guddu AI • Secure API connection coming next</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
